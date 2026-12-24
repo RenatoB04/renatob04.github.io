@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paulo Bastos | Software engineer</title>
+<meta property="og:title" content="Paulo Bastos | Software engineer">
+<meta property="og:description" content="Backend, AI document pipelines and game development.">
+<meta property="og:type" content="website">
+<meta name="description" content="Paulo Bastos, software engineering student working on backend systems, AI tooling and Unity.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231f5fd1'/><text x='16' y='22' font-size='15' font-family='monospace' text-anchor='middle' fill='white'>PB</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700;800&family=Geist+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+  try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#top">Skip to content</a>
+<div id="progress"></div>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">renatob04</a>
+    <nav id="menu">
+      <a href="#now">Now</a>
+      <a href="#pipeline">Demo</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="cmdk" type="button">Ctrl K</button>
+    <button id="burger" type="button" aria-controls="menu" aria-expanded="false">Menu</button>
+    <button id="theme" type="button">Theme</button>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+  <section class="hero">
+    <div>
+      <p class="hello">Paulo Bastos</p>
+      <h1>I turn messy problems into working software.</h1>
+      <p class="lead">Backend, AI tooling and a background in game development.</p>
+      <p class="muted">Software engineering student in Barcelos, Portugal. Currently building AI tooling for a textile ERP at Macwin, while doing a Master’s in Computer Engineering.</p>
+      <div class="actions">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="https://github.com/RenatoB04" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/renatob04/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="term" id="term">
+      <div class="term-bar"><i></i><i></i><i></i><span>paulo@barcelos: ~</span></div>
+      <div class="term-out" id="out" aria-live="polite"></div>
+      <div class="chips"><button data-cmd="whoami">whoami</button><button data-cmd="stack">stack</button><button data-cmd="now">now</button><button data-cmd="projects">projects</button></div>
+      <form id="termform"><span>$</span><input id="cmd" aria-label="Terminal command" placeholder="type help" autocomplete="off" spellcheck="false"></form>
+    </div>
+  </section>
+
+  <section id="now">
+    <h2>What I’m working on now</h2>
+    <div class="bento">
+      <div class="card wide"><h3>Document intelligence for a textile ERP</h3><p>Dify workflows and APIs that read orders and certificates, decode QR codes and return data the ERP can trust.</p><p class="tags">Dify, LLMs, REST, Omnis Studio</p></div>
+      <div class="card"><h3>One schema, many clients</h3><p>A universal JSON format for orders that arrive in very different PDF layouts.</p><p class="tags">Data modelling, JSON</p></div>
+      <div class="card"><h3>ERP integration</h3><p>Omnis Studio screens that send documents to the extraction APIs and show the results where people already work.</p><p class="tags">Omnis Studio, REST</p></div>
+      <div class="card wide"><h3>QR code enrichment</h3><p>Decoding the QR codes inside documents and merging what they say into the extracted JSON.</p><p class="tags">APIs, data quality</p></div>
+    </div>
+  </section>
+
+  <section id="pipeline">
+    <h2>A document pipeline, including when things go wrong</h2>
+    <p class="muted">Simplified simulation with made-up data. Try both inputs.</p>
+    <div class="actions"><button class="btn primary" type="button" data-run="clean">Run clean PDF</button><button class="btn" type="button" data-run="scan">Run bad scan</button><button class="btn" type="button" id="speed">Speed: 1x</button></div>
+    <ol class="nodes">
+      <li data-n="in">Ingest</li><li data-n="class">Classify</li><li data-n="ocr">OCR</li><li data-n="qr">Decode QR</li>
+      <li data-n="llm">LLM extract</li><li data-n="valid">Validate schema</li><li data-n="human">Human review</li><li data-n="erp">ERP sync</li>
+    </ol>
+    <p class="caption" id="caption" role="status">Pick an input to start. Each step explains itself here.</p>
+    <div class="panels"><pre class="log" id="log">$ pipeline --watch ./inbox
+workers ready, schema v1.0 loaded
+waiting for a document…</pre><pre class="json"><code id="json">{ }</code></pre></div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <dl class="rows">
+      <div><dt>Backend and data</dt><dd>ASP.NET Core (Minimal API), Entity Framework Core, SQL Server, Swagger / OpenAPI, REST API design</dd></div>
+      <div><dt>AI and automation</dt><dd>Dify workflows, document data extraction, ERP integration</dd></div>
+      <div><dt>Distributed systems</dt><dd>Python, PostgreSQL, Docker Compose, Kubernetes, YARP, GitHub Actions, LangGraph</dd></div>
+      <div><dt>Game development</dt><dd>C#, Unity, Netcode for GameObjects, Photon PUN, Unity Relay, NavMesh AI</dd></div>
+      <div><dt>Tools and mobile</dt><dd>Git, ServiceNow, Firebase, Android (MVVM), CameraX / ML Kit, OpenCV</dd></div>
+    </dl>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li class="current">
+        <h3>AI Developer Intern, Macwin</h3>
+        <p class="when">September 2026 to present, on site in Barcelos</p>
+        <ul>
+          <li>Developing AI tools and Dify workflows that plug into the company’s textile ERP</li>
+          <li>Automating the reading of PDF documents into structured JSON</li>
+          <li>Connecting AI services to the ERP through REST APIs</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Application Developer (Curricular Internship), Fujitsu</h3>
+        <p class="when">February 2026 to July 2026</p>
+        <p>Backend for a Digital Twin platform of a football stadium, for real-time simulation and monitoring.</p>
+        <ul>
+          <li>Built RESTful ASP.NET Core Minimal APIs with DTOs for real-time frontend communication</li>
+          <li>Designed normalized SQL Server schemas with EF Core, with auditing through Global Query Filters</li>
+          <li>Wrote an asynchronous C# telemetry simulation engine to regulate data ingestion</li>
+          <li>Integrated ServiceNow incident management into the Unity interface</li>
+          <li>Authored a C# API SDK for Unity covering frontend CRUD operations</li>
+        </ul>
+      </li>
+      <li>
+        <h3>Customer Support, Vodafone</h3>
+        <p class="when">November 2022 to July 2023</p>
+        <ul>
+          <li>Resolved technical and billing issues and explained them in accessible terms</li>
+          <li>Logged and escalated cases through internal CRM systems</li>
+        </ul>
+      </li>
+    </ol>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article>
+      <p class="tags">Group university project</p>
+      <h3><a href="https://github.com/RenatoB04/Lesto" target="_blank" rel="noopener">Lesto: last-mile delivery platform</a></h3>
+      <p>Distributed REST API that takes a delivery from a free-text Portuguese address to a priced, paid and routed order.</p>
+      <ul><li>YARP API gateway in front of identity, order and payment services, with two order service instances</li><li>Route optimisation with pickup-before-delivery rules, using OSRM and Nominatim</li><li>JWT role-based access, Stripe checkout and refunds in test mode, xUnit tests</li></ul>
+      <div class="arch"><span>Gateway</span><span>Identity</span><span>Orders ×2</span><span>Payments</span><span>PostgreSQL</span></div>
+      <p class="when">C#, .NET 10, EF Core, PostgreSQL, Docker Compose</p>
+      <p class="view">View on GitHub</p>
+    </article>
+    <article>
+      <p class="tags">Master’s project</p>
+      <h3><a href="https://github.com/RenatoB04/PVD" target="_blank" rel="noopener">Agentic data visualisation</a></h3>
+      <p>LLM agents that help clean, chart and audit open data on electricity consumption by Portuguese municipality, from E-REDES.</p>
+      <ul><li>LangGraph loop with generator, validator, executor and critic agents</li><li>Agents for chart selection, trend captions, colour auditing and integrity checks</li><li>Figures can be reproduced without an LLM or API key, from saved code and cleaning plans</li></ul>
+      <div class="arch"><span>Generate</span><span>Validate</span><span>Execute</span><span>Critique</span></div>
+      <p class="when">Python, LangChain, LangGraph, pandas, matplotlib</p>
+      <p class="view">View on GitHub</p>
+    </article>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <dl class="rows">
+      <div><dt>2026 to present</dt><dd>Master’s Degree in Computer Engineering<br><span class="muted">Universidade Politécnica do Cávado e Ave</span></dd></div>
+      <div><dt>2023 to 2026</dt><dd>Bachelor’s Degree in Digital Games Engineering<br><span class="muted">Universidade Politécnica do Cávado e Ave</span></dd></div>
+    </dl>
+    <h2>Certificates</h2>
+    <dl class="rows">
+      <div><dt>October 2025</dt><dd>Algorithms and Java Programming<br><span class="muted">Universidade Politécnica do Cávado e Ave</span></dd></div>
+      <div><dt>September 2025</dt><dd>Algorithms and Python Programming<br><span class="muted">Universidade Politécnica do Cávado e Ave</span></dd></div>
+      <div><dt>September 2025</dt><dd><a href="https://certificates.cs50.io/d37b250f-092c-41d8-9af6-6053caffc07c.pdf?size=letter" target="_blank" rel="noopener">CS50: Introduction to Computer Science</a><br><span class="muted">Harvard University (remote)</span></dd></div>
+      <div><dt>Languages</dt><dd>Portuguese (native), <a href="https://cert.efset.org/en/a7BDCU" target="_blank" rel="noopener">English (advanced, certificate)</a>, Spanish (intermediate)</dd></div>
+    </dl>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="muted">Have a role, a project or a question? Send me a message and I’ll reply by email.</p>
+    <form id="form">
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+      <label class="full">Message<textarea name="message" rows="5" required></textarea></label>
+      <input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off">
+      <button class="btn primary" type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p class="why"><strong>Why complicate?</strong> Hand-built with HTML, CSS and vanilla JavaScript. No frameworks, no build step. <a href="https://github.com/RenatoB04/renatob04.github.io">View source</a></p>
+  <span>© <span id="year">2026</span> Paulo Bastos</span>
+  <span><a href="https://github.com/RenatoB04">GitHub</a> <a href="https://www.linkedin.com/in/renatob04/">LinkedIn</a></span>
+</footer>
+<dialog id="palette" aria-label="Command palette"><input id="search" placeholder="Jump to or run…" autocomplete="off"><ul id="results"></ul></dialog>
+<script src="script.js"></script>
+</body>
+</html>
