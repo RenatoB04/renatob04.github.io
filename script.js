@@ -48,7 +48,7 @@ const open = (url) => window.open(url, "_blank", "noopener");
 const commands = {
   help: "whoami  stack  now  projects  experience  contact  github  linkedin  theme  clear\n(some commands are not listed)",
   whoami: "Paulo Bastos, software engineering student.\nBarcelos, Portugal.",
-  stack: "backend  C#, ASP.NET Core, EF Core, SQL Server\nai       Dify, document extraction\ngames    Unity, Netcode, Photon\ntools    Git, Firebase, OpenCV",
+  stack: "backend  C#, ASP.NET Core, EF Core\nai       Python, LangGraph, Dify\ninfra    PostgreSQL, SQL Server, Docker, Kubernetes",
   now: "AI document pipelines for a textile ERP @ Macwin\nKubernetes and agentic dataviz @ IPCA (MSc)",
   projects: "Lesto   last-mile delivery, .NET services\nPVD     LangGraph agents for dataviz",
   "sudo hire paulo": "Permission granted. Type contact."
