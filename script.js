@@ -47,9 +47,9 @@ const go = (id) => $(id).scrollIntoView();
 const open = (url) => window.open(url, "_blank", "noopener");
 const commands = {
   help: "whoami  stack  now  projects  experience  contact  github  linkedin  theme  clear\n(some commands are not listed)",
-  whoami: "Paulo Bastos, software engineering student.\nBraga, Portugal.",
+  whoami: "Paulo Bastos, software engineer.\nBraga, Portugal.",
   stack: "backend  C#, ASP.NET Core, EF Core\nai       Python, LangGraph, Dify\ninfra    PostgreSQL, SQL Server, Docker, Kubernetes",
-  now: "AI document pipelines for a textile ERP @ Macwin\nKubernetes and agentic dataviz @ IPCA (MSc)",
+  now: "AI workflows and ERP integrations @ Macwin\nMSc Computer Engineering @ IPCA",
   projects: "Lesto   last-mile delivery, .NET services\nPVD     LangGraph agents for dataviz",
   "sudo hire paulo": "Permission granted. Type contact."
 };

@@ -40,9 +40,9 @@
   <section class="hero">
     <div>
       <p class="hello">Paulo Bastos</p>
-      <h1>I turn messy problems into working software.</h1>
-      <p class="lead">Backend, AI tooling and a background in game development.</p>
-      <p class="muted">Software engineering student in Braga, Portugal. Currently building AI tooling for a textile ERP at Macwin, while doing a Master’s in Computer Engineering.</p>
+      <h1>I build backend systems, integrations and AI tools.</h1>
+      <p class="lead">From API design to the screen people actually use.</p>
+      <p class="muted">Software engineer in Braga, Portugal. Currently building AI and integration features at Macwin, while doing a Master’s in Computer Engineering.</p>
       <div class="actions">
         <a class="btn primary" href="#contact">Get in touch</a>
         <a class="btn" href="https://github.com/RenatoB04" target="_blank" rel="noopener">GitHub</a>
@@ -58,12 +58,12 @@
   </section>
 
   <section id="now">
-    <h2>What I’m working on now</h2>
+    <h2>What I work on</h2>
     <div class="bento">
-      <div class="card wide"><h3>Document intelligence for a textile ERP</h3><p>Dify workflows and APIs that read orders and certificates, decode QR codes and return data the ERP can trust.</p><p class="tags">Dify, LLMs, REST, Omnis Studio</p></div>
-      <div class="card"><h3>One schema, many clients</h3><p>A universal JSON format for orders that arrive in very different PDF layouts.</p><p class="tags">Data modelling, JSON</p></div>
-      <div class="card"><h3>ERP integration</h3><p>Omnis Studio screens that send documents to the extraction APIs and show the results where people already work.</p><p class="tags">Omnis Studio, REST</p></div>
-      <div class="card wide"><h3>QR code enrichment</h3><p>Decoding the QR codes inside documents and merging what they say into the extracted JSON.</p><p class="tags">APIs, data quality</p></div>
+      <div class="card wide"><h3>AI and automation</h3><p>LLM workflows that take real business documents and return validated data: prompts, schemas, error handling and the cases that need a human.</p><p class="tags">Dify, LLMs, JSON schema</p></div>
+      <div class="card"><h3>Backend and integrations</h3><p>REST APIs and the glue between them and existing software, including an ERP used in day-to-day operations.</p><p class="tags">REST, Omnis Studio, Swagger, Postman</p></div>
+      <div class="card"><h3>Distributed systems</h3><p>Services behind a gateway, containerised, with automated builds and Kubernetes deployments.</p><p class="tags">Docker, Kubernetes, GitHub Actions</p></div>
+      <div class="card wide"><h3>Data and visualisation</h3><p>Cleaning open data and using LLM agents to build and audit charts that don’t mislead.</p><p class="tags">Python, pandas, LangGraph</p></div>
     </div>
   </section>
 
@@ -99,9 +99,11 @@ waiting for a document…</pre><pre class="json"><code id="json">{ }</code></pre
         <h3>AI Developer Intern, Macwin</h3>
         <p class="when">September 2026 to present</p>
         <ul>
-          <li>Building Dify workflows and AI tools that plug into a textile ERP</li>
-          <li>Turning PDF documents into validated, structured JSON with one schema across layouts</li>
-          <li>Integrating extraction and QR code APIs into the ERP’s Omnis Studio interface</li>
+          <li>Designing AI workflows in Dify for a textile ERP, from prompt to API response</li>
+          <li>Modelling a shared JSON schema for documents that arrive in very different layouts</li>
+          <li>Building Omnis Studio screens that call extraction and QR code APIs and handle their results</li>
+          <li>Testing and debugging integrations end to end, including failure cases</li>
+          <li>Turning day-to-day business needs into technical solutions with the team</li>
         </ul>
       </li>
       <li>
@@ -120,22 +122,32 @@ waiting for a document…</pre><pre class="json"><code id="json">{ }</code></pre
   <section id="projects">
     <h2>Projects</h2>
     <article>
+      <div class="body">
       <p class="tags">Group university project</p>
       <h3><a href="https://github.com/RenatoB04/Lesto" target="_blank" rel="noopener">Lesto: last-mile delivery platform</a></h3>
       <p>Distributed REST API that takes a delivery from a free-text Portuguese address to a priced, paid and routed order.</p>
       <ul><li>YARP API gateway in front of identity, order and payment services, with two order service instances</li><li>Route optimisation with pickup-before-delivery rules, using OSRM and Nominatim</li><li>JWT role-based access, Stripe checkout and refunds in test mode, xUnit tests</li></ul>
-      <div class="arch"><span>Gateway</span><span>Identity</span><span>Orders ×2</span><span>Payments</span><span>PostgreSQL</span></div>
+      
       <p class="when">C#, .NET 10, EF Core, PostgreSQL, Docker Compose</p>
       <p class="view">View on GitHub</p>
+    </div>
+      <div class="visual"><div class="diagram" role="img" aria-label="Lesto architecture: client, API gateway, identity, order and payment services, PostgreSQL">
+        <span>Client</span><i>↓</i><span>YARP gateway</span><i>↓</i>
+        <div><span>Identity</span><span>Orders ×2<small>OSRM, Nominatim</small></span><span>Payments<small>Stripe</small></span></div>
+        <i>↓</i><span>PostgreSQL</span>
+      </div></div>
     </article>
     <article>
+      <div class="body">
       <p class="tags">Master’s project</p>
       <h3><a href="https://github.com/RenatoB04/PVD" target="_blank" rel="noopener">Agentic data visualisation</a></h3>
       <p>LLM agents that help clean, chart and audit open data on electricity consumption by Portuguese municipality, from E-REDES.</p>
       <ul><li>LangGraph loop with generator, validator, executor and critic agents</li><li>Agents for chart selection, trend captions, colour auditing and integrity checks</li><li>Figures can be reproduced without an LLM or API key, from saved code and cleaning plans</li></ul>
-      <div class="arch"><span>Generate</span><span>Validate</span><span>Execute</span><span>Critique</span></div>
+      
       <p class="when">Python, LangChain, LangGraph, pandas, matplotlib</p>
       <p class="view">View on GitHub</p>
+    </div>
+      <div class="visual"><svg class="graph" viewBox="0 0 340 400" role="img" aria-label="LangGraph flow: generator, validator, executor and critic, with retry and give up paths"><defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z"/></marker></defs><g class="e"><path d="M165 40V60"/><path d="M165 96V130"/><path d="M165 166V200"/><path d="M165 236V270"/><path d="M165 306V345"/></g><g class="e retry"><path d="M100 148H45V78H100"/><path d="M100 218H45V150" marker-end="none"/><path d="M100 288H45V220" marker-end="none"/></g><g class="e fail"><path d="M230 148H300V320"/><path d="M230 218H300V320"/><path d="M230 288H300V320"/><path d="M300 356V363H200"/></g><rect class="n end" x="130" y="4" width="70" height="36" rx="8"/><text x="165.0" y="27">start</text><rect class="n" x="100" y="60" width="130" height="36" rx="8"/><text x="165.0" y="83">generator</text><rect class="n" x="100" y="130" width="130" height="36" rx="8"/><text x="165.0" y="153">validator</text><rect class="n" x="100" y="200" width="130" height="36" rx="8"/><text x="165.0" y="223">executor</text><rect class="n" x="100" y="270" width="130" height="36" rx="8"/><text x="165.0" y="293">critic</text><rect class="n end" x="130" y="345" width="70" height="36" rx="8"/><text x="165.0" y="368">end</text><rect class="n stop" x="265" y="320" width="70" height="36" rx="8"/><text x="300.0" y="343">give up</text><text class="l" x="30" y="190" transform="rotate(-90 30 190)">rejected, retry</text><text class="l" x="200" y="329">approved</text><text class="l" x="322" y="220" transform="rotate(90 322 220)">limit reached</text></svg></div>
     </article>
   </section>
 
